@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Padhmawathy Easwaran — Development & Engineering</title>
+<meta name="description" content="Padhmawathy Easwaran — AI & Data Science graduate building websites, internal tools, and cross-platform apps with Python, C#/.NET, React, and AI-assisted development." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#top"><span class="brand-mark">◆</span> Padhma<span class="brand-dim">/dev</span></a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <p class="hero-kicker mono reveal">Padhma / Development&nbsp;&amp;&nbsp;Engineering</p>
+    <h1 class="hero-title reveal">
+      From a business problem<br />
+      to <em>working software.</em>
+    </h1>
+    <p class="hero-lede reveal">
+      I'm Padhma, an AI &amp; Data Science graduate building websites, internal tools,
+      and cross-platform apps with Python, C#/.NET, React, and AI-assisted development.
+    </p>
+    <p class="hero-meta mono reveal">
+      <span class="dot dot-live"></span> Based in Erode, Tamil Nadu
+    </p>
+    <div class="hero-scroll mono reveal">
+      <a href="#work">Selected work ↓</a>
+    </div>
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><i>·</i><span>C#</span><i>·</i><span>.NET</span><i>·</i><span>React</span><i>·</i><span>SQL Server</span><i>·</i><span>Automation testing</span><i>·</i><span>UAT</span><i>·</i><span>Claude</span><i>·</i><span>ChatGPT</span><i>·</i>
+        <span>Python</span><i>·</i><span>C#</span><i>·</i><span>.NET</span><i>·</i><span>React</span><i>·</i><span>SQL Server</span><i>·</i><span>Automation testing</span><i>·</i><span>UAT</span><i>·</i><span>Claude</span><i>·</i><span>ChatGPT</span><i>·</i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work">
+    <div class="section-head">
+      <h2 class="mono section-label">Selected work<br />Apps / Web / AI</h2>
+    </div>
+
+    <!-- Project 01 : DevTrack -->
+    <article class="project reveal" id="devtrack">
+      <div class="project-copy">
+        <p class="mono project-index">01 / Published app</p>
+        <h3 class="project-title">DevTrack</h3>
+        <p class="project-tagline">Make time for what matters.</p>
+        <p class="project-desc">
+          A productivity tracker built from scratch: productive hours, work logs,
+          calendar, and task management. Redesigned around minimalist, essentialist
+          principles after UX research.
+        </p>
+        <ul class="project-facts mono">
+          <li>Published on Microsoft Store / Android / Mac</li>
+        </ul>
+        <a class="project-link" href="https://apps.microsoft.com/detail/devtrack" target="_blank" rel="noopener">
+          View on Microsoft Store <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <figure class="project-visual">
+        <figcaption class="mono visual-caption">Illustrative interface</figcaption>
+        <div class="mock-window" role="img" aria-label="DevTrack app interface mockup showing today's tasks and weekly plan">
+          <div class="mock-chrome">
+            <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+            <span class="mock-url mono">devtrack — today</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-col">
+              <p class="mock-label mono">Today</p>
+              <label class="mock-task"><input type="checkbox" checked /><span><s>Refine the details</s></span></label>
+              <label class="mock-task"><input type="checkbox" /><span>Build something useful</span></label>
+              <div class="mock-hours">
+                <p class="mock-label mono">Productive hours</p>
+                <div class="mock-bars">
+                  <i style="--h:40%"></i><i style="--h:70%"></i><i style="--h:55%"></i>
+                  <i style="--h:85%"></i><i style="--h:60%"></i><i class="is-today" style="--h:45%"></i><i class="is-empty" style="--h:8%"></i>
+                </div>
+              </div>
+            </div>
+            <div class="mock-col">
+              <p class="mock-label mono">This week</p>
+              <label class="mock-task"><input type="checkbox" /><span>Make room to explore</span></label>
+              <label class="mock-task"><input type="checkbox" /><span>Keep it simple</span></label>
+              <div class="mock-note">Focus is a feature,<br />not a schedule.</div>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </article>
+
+    <!-- Project 02 : Test Case Generator -->
+    <article class="project project--alt reveal" id="tcg">
+      <div class="project-copy">
+        <p class="mono project-index">02 / Automation tool</p>
+        <h3 class="project-title">Test Case Generator</h3>
+        <p class="project-tagline">From requirements to test cases.</p>
+        <p class="project-desc">
+          A tool that automatically generates test cases, turning a repetitive part of
+          the development workflow into a more structured process.
+        </p>
+        <ul class="project-facts mono">
+          <li>Test automation / Internal tooling</li>
+        </ul>
+        <a class="project-link" href="#contact">
+          Illustrative workflow <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <figure class="project-visual">
+        <figcaption class="mono visual-caption">Requirement / Generate / Review</figcaption>
+        <div class="mock-flow" role="img" aria-label="Test case generator workflow mockup">
+          <div class="flow-step">
+            <p class="mock-label mono">Requirement</p>
+            <div class="flow-doc">
+              <i></i><i></i><i style="width:60%"></i>
+            </div>
+          </div>
+          <div class="flow-arrow mono">→</div>
+          <div class="flow-step">
+            <p class="mock-label mono">Generate</p>
+            <div class="flow-engine">
+              <span class="mono">AI</span>
+              <div class="flow-pulse"></div>
+            </div>
+          </div>
+          <div class="flow-arrow mono">→</div>
+          <div class="flow-step flow-step--wide">
+            <p class="mock-label mono">Review</p>
+            <ul class="flow-cases mono">
+              <li>☑ Validate required fields</li>
+              <li>☑ Check expected results</li>
+              <li>☐ Cover edge cases</li>
+            </ul>
+          </div>
+        </div>
+      </figure>
+    </article>
+
+    <!-- Also built -->
+    <aside class="alsobuilt reveal">
+      <h4 class="mono also-label">Also built</h4>
+      <div class="also-grid">
+        <div class="also-item">
+          <p class="also-name">Traffic Sign Recognition</p>
+          <p class="also-desc">Deep learning image classification in Python.</p>
+        </div>
+        <div class="also-item">
+          <p class="also-name">Leaf Disease Detection</p>
+          <p class="also-desc">Image-based plant disease classification in Python.</p>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="section-head">
+      <h2 class="mono section-label">About &amp; experience</h2>
+    </div>
+    <div class="about-intro reveal">
+      <h3 class="about-title">Technical thinking.<br />A creative approach.</h3>
+      <p class="about-desc">
+        I understand a business problem, design the solution, and build it. My work spans
+        production software at Aptean, client websites and internal tools at Visionary X,
+        and a published productivity app.
+      </p>
+      <p class="about-stack mono">Python · C# · .NET · React · SQL&nbsp;Server (SSMS) · Automation testing · UAT · Claude · ChatGPT</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="tl-item reveal">
+        <p class="mono tl-date">Sep 2026 — Present</p>
+        <div class="tl-body">
+          <h4 class="tl-role">Technical &amp; Creative Generalist Intern · Visionary X</h4>
+          <p class="tl-desc">Build client websites for Akmi International, HD Florals, and Beyond Paws, from requirements to delivery. Built an internal lead tracker and create client social media creatives using React and AI-assisted tools.</p>
+        </div>
+      </li>
+      <li class="tl-item reveal">
+        <p class="mono tl-date">Feb 2026 — Aug 2026</p>
+        <div class="tl-body">
+          <h4 class="tl-role">Associate Engineer Intern · Aptean</h4>
+          <p class="tl-desc">Worked on a Transportation Management System, developed and shipped a production feature, performed automation testing, and supported UAT using C#, .NET, and SSMS.</p>
+        </div>
+      </li>
+      <li class="tl-item reveal">
+        <p class="mono tl-date">2026 — Present</p>
+        <div class="tl-body">
+          <h4 class="tl-role">Chief Marketing Officer · ALGO</h4>
+          <p class="tl-desc">Created content, built an early Reddit community, and managed LinkedIn, Instagram, and YouTube, including AI-generated video content.</p>
+        </div>
+      </li>
+      <li class="tl-item reveal">
+        <p class="mono tl-date">Education</p>
+        <div class="tl-body">
+          <h4 class="tl-role">B.Tech · Artificial Intelligence and Data Science</h4>
+          <p class="tl-desc">Nehru Institute of Engineering and Technology, Coimbatore. Graduated April 2026 · CGPA 8.4.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <p class="mono contact-kicker reveal">Let's connect</p>
+    <h2 class="contact-title reveal">Have a problem worth solving?<br /><em>Let's talk.</em></h2>
+    <div class="contact-links reveal">
+      <a class="contact-mail" href="mailto:padhmawathyeaswaran@gmail.com">padhmawathyeaswaran@gmail.com</a>
+      <a href="tel:+919488335622">+91 9488335622</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="mono">© 2026 Padhmawathy Easwaran</p>
+  <p class="mono footer-made">Made with intention.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
